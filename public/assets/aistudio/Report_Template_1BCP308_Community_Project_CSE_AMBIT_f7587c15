@@ -1,0 +1,437 @@
+﻿1BCP308 | [Project Title] | Team: [Number]
+________________
+
+
+VISVESVARAYA TECHNOLOGICAL UNIVERSITY
+JNANA SANGAMA, BELAGAVI - 590018
+  
+
+
+
+A PROJECT REPORT ON
+
+
+[INSERT APPROVED PROJECT TITLE IN ALL CAPS]
+
+
+Submitted in partial fulfillment of the requirements for the award of the course
+COMMUNITY PROJECT / SOCIETAL PROJECT (1BCP308)
+Under Scheme 2025 | AEC/SDC | Semester 3
+
+
+SUBMITTED BY TEAM NO: [Insert Team Number]
+NAME OF THE STUDENT
+	UNIVERSITY SEAT NUMBER (USN)
+	DIV
+	[Student Name 1]
+	[USN 1]
+	[A/B/C]
+	[Student Name 2]
+	[USN 2]
+	[A/B/C]
+	[Student Name 3]
+	[USN 3]
+	[A/B/C]
+	[Student Name 4]
+	[USN 4]
+	[A/B/C]
+	
+
+Under the Guidance of
+[INSERT GUIDE NAME WITH DESIGNATION]
+
+
+DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING
+ANUVARTIK MIRJI BHARATESH INSTITUTE OF TECHNOLOGY
+BASAVAN KUDACHI EXTENSION, BELAGAVI - 591124
+2026 - 2027
+ANUVARTIK MIRJI BHARATESH INSTITUTE OF TECHNOLOGY
+DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING
+  
+
+
+
+CERTIFICATE
+
+
+Certified that the community project work titled "[INSERT APPROVED PROJECT TITLE IN ALL CAPS]" is a bonafide work carried out by the student team listed below in partial fulfillment of the academic requirements for the award of the course Community Project / Societal Project (Course Code: 1BCP308) in the 3rd Semester of Computer Science & Engineering during the academic year 2026–2027.
+TEAM MEMBERS:
+• [Student Name 1] ([USN 1]) | Division: [A/B/C]
+	• [Student Name 2] ([USN 2]) | Division: [A/B/C]
+	• [Student Name 3] ([USN 3]) | Division: [A/B/C]
+	• [Student Name 4] ([USN 4]) | Division: [A/B/C]
+	
+
+
+
+________________
+	________________
+	________________
+	________________
+	[Guide Name]
+	[Panel Member Name]
+	Dr. Manjula Ramannavar
+	Dr. M. S. Patil
+	Guide
+	Panel Member
+	Head of Department
+	Principal
+	Dept. of CSE
+	Dept. of CSE
+	Dept. of CSE
+	AMBIT, Belagavi
+	
+
+
+
+External SEE Examiners:
+	1. Examiner 1
+	Name:
+	___________________
+	Signature:
+	____________
+	2. Examiner 2
+	Name:
+	___________________
+	Signature:
+	____________
+	
+
+Table of Contents
+1. Problem Identification & Relevance to Society/Environment        1
+1.1 Context and Baseline Conditions        1
+1.2 Problem Statement        1
+1.3 Project Boundaries (What the App Will and Won't Do)        1
+1.4 POs, SDGs, and COs        1
+2. Literature Review & Existing Solution Analysis        3
+3. Stakeholder Interaction, Data Collection & Analysis        4
+3.1 Field Surveys and Interaction Record        4
+3.2 Requirements Analysis (Data Interpretation)        4
+4. Engineering Approach, Technical Depth & Feasibility        5
+4.1 Proposed Solution Architecture        5
+4.2 Handling Real-World Challenges        5
+5. Implementation Details & Prototype Development (Detailed Project Report - DPR)        6
+5.1 Development Plan        6
+5.2 Core Code Modules        6
+5.3 Team Work Distribution & Individual Contribution Matrix        7
+6. Testing, Field Validation & Social Impact Assessment        8
+6.1 Test Cases and Validation Matrix        8
+6.2 Societal Benefit & Sustainability Blueprint        8
+6.3 Future Scaling, Team Learning and Social Reflection        9
+References        10
+7. Annexures        11
+7.1 Annexure A        11
+7.2 Annexure B        12
+
+
+
+
+1. Problem Identification & Relevance to Society/Environment
+This chapter explains where our project takes place, the problem we found, and how it links to the syllabus goals.
+1.1 Context and Baseline Conditions
+The place chosen for this project is [Insert where you did your project: e.g., Government Primary School, local Old-Age Home, or Gram Panchayat office]. When we visited this place, we found that the people there face a major problem with [Insert the main issue: e.g., everything is currently tracked on paper, which gets lost easily; or elderly people forget when to take their pills].
+1.2 Problem Statement
+"Our goal is to design and build a simple, low-cost, and easy-to-use digital system to fix [Insert the main issue] for [Insert who you are helping] in [Insert your town or neighborhood]."
+1.3 Project Boundaries (What the App Will and Won't Do)
+* The project implements [Core system feature 1], [Core system feature 2], and a user-facing interaction module.
+* The system does not manage [Features out of academic/credit scope, e.g., large-scale commercial payment gateways, cross-regional logistics tracking].
+* In compliance with course directives, this project operates purely as an academic, socially responsible, technically focused, politically neutral platform, and in accordance with the VTU Educational Social Responsibility (ESR) mandate.
+1.4 POs, SDGs, and COs
+This project aligns directly with the institutional attributes and global sustainability targets specified in the course syllabus guidelines:
+
+
+
+
+Table 1.1: Mapping of Program Outcomes, UN SDGs, and Course Outcomes
+Alignment Category
+	Target Code / Goal
+	How Our Project Addresses It
+	Program Outcomes (POs)
+	PO [5, 6]
+	Applies simple, modern software tools to solve a real local community challenge safely and responsibly.
+	UN Sustainable Development Goals (SDGs)
+	SDG [Insert Goal No. & Name, e.g., 3 - Good Health]
+	Improves community well-being by providing [brief 1-line benefit, e.g., timely medicine alerts / faster civic reporting].
+	Course Outcomes (CO1–CO6)
+	CO1 – CO3 (Field & Ethics)
+	Identified [problem] via field visits in [Location] (CO1), gathered survey data (CO2), and maintained politically neutral ESR conduct (CO3).
+	Course Outcomes (CO1–CO6)
+	CO4 – CO6 (Design & Delivery)
+	Converted [Number] user responses into requirements (CO4), ensured zero-cost feasibility (CO5), and built/handed over a working app (CO6).
+	
+
+
+
+
+
+2. Literature Review & Existing Solution Analysis
+This chapter looks at what solutions already exist and explains how our project is different/better.
+Before building our application, we reviewed existing tools and manual workflows used in the community to identify key gaps:
+Table 2.1: Comparison of Existing Solutions vs. Proposed System
+Existing System / App
+	Limitation in Local Context
+	How Our Solution Improves It
+	[Existing App 1 Name, e.g., Commercial Portal]
+	High subscription cost and English-only interface that local users find difficult to navigate.
+	Completely free, open-source tool with a simplified [Kannada / local language] interface.
+	[Existing App 2 Name / Manual Paper Register]
+	Requires continuous high-speed internet or relies on paper logs that get lost and delay updates.
+	Works offline on basic smartphones with automated input checks and instant local record saving.
+	
+
+
+
+
+
+
+
+3. Stakeholder Interaction, Data Collection & Analysis
+This chapter documents how we talked to real people to figure out what features the app needs.
+3.1 Field Surveys and Interaction Record
+We went to the field to speak directly with the local users and coordinators: 
+* How we talked to them: [Structured Interviews / Simple paper surveys / Direct observation]
+* How many people we surveyed: [e.g., 5 local residents, 2 school teachers]
+3.2 Requirements Analysis (Data Interpretation)
+Based on our field survey responses, we categorized the system requirements into functional and non-functional needs:
+* What the app must do (Functional): The app must let users enter [Data fields], send out an automatic [Alert or reminder], and show a simple status page.
+* How the app must behave (Non-Functional): The app's buttons and menus must be in [Kannada / local language] so the elderly can use it. It must also work on slow, basic smartphones.
+Table 3.1: Summary of Field Survey Responses (N = [Insert Total Respondents])
+Survey Question
+	Key Finding (%)
+	Design Implication for Our App
+	Frequency of manual/paper errors
+	[e.g., 80% reported daily errors]
+	Automated input validation & digital logs
+	Language preference
+	[e.g., 90% preferred Kannada UI]
+	Full Kannada labels and large-font buttons
+	Device and internet availability
+	[e.g., 70% use basic Android / spotty data]
+	Lightweight offline-first browser interface
+	
+
+
+
+
+
+
+
+
+
+4. Engineering Approach, Technical Depth & Feasibility
+This chapter explains the basic setup of our code and database.
+4.1 Proposed Solution Architecture
+Our system uses a 3-part layout:
+* The Frontend (What the user sees) Presentation Layer (UI): Built using tools like [HTML/CSS/JavaScript or Android XML code].
+* The Backend (The brain of the app) Application Logic Layer: Handles the main work loops like [matching code, date calculators, or notification timing logic].
+* The Database (Where data is saved) Data Layer: Uses database [SQLite / Firebase / Local mobile storage] to save records.
+
+
+
+
+[Insert Figure 4.1: System Architecture / Data Flow Diagram]
+
+
+	Figure 4.1: System Architecture Diagram
+	4.2 Handling Real-World Challenges
+Before writing our code, we looked at the practical limits of our users and applied the engineering solutions shown in Table 4.1.
+Table 4.1: Feasibility, constraints and solution
+Feasibility Metric
+	Practical Constraints Considered
+	Engineering Solution Applied
+	Technical
+	Limited user technical literacy & device hardware profiles
+	Lightweight browser compatibility; minimal client-side execution loops
+	Financial / Cost
+	Zero budgetary allowance for community end-users
+	Built entirely using open-source, community-edition toolsets
+	Safety / Security
+	Exposure to data leaks or cyber fraud threats
+	Client-side input validation text sanitation to block script injections
+	
+
+5. Implementation Details & Prototype Development (Detailed Project Report - DPR)
+This chapter shows our 15-week timeline, lists the main parts of our app's code, and explains who did what work in our team.
+5.1 Development Plan
+We planned and tracked our project work week-by-week over a 15-week semester, as 1. Group formation, 2. Selecting an approved community project topic, 3. Field visit and talking to people, 4. Finalizing the problem statement, 5. Checking existing apps, 6. Planning work and assigning roles, 7. Brainstorming technical feasibility, 8. Drawing system design diagrams, 9. Code logic and data fields, 10 and 11. Writing code, building the app, 12 and 13. Testing the app and fixing bugs, 14. Handing over app and field testing, and 15. Project documentation.
+5.2 Core Code Modules
+Our working system is split into three core code blocks. Together, these form the technical basis for our project deliverable:
+* Module 1: Front-end UI (What users see): This block handles the data entry screens. It captures what the user types or clicks [e.g., patient names, crop requirements, or garbage details] and checks for invalid inputs to keep the system running smoothly.
+* Module 2: Core Logic (The system calculations): This block processes the underlying app rules [e.g., calculating when a plant needs water, sorting out a low-stock inventory warning, or checking an expiry date matrix].
+* Module 3: Back-end / Output (Database saving and screen alerts): This block handles what the final user sees [e.g., showing a clean high-contrast summary block on the screen, sending a pop-up alert, or rendering a basic digital layout map].
+
+
+
+
+[Insert Figure 5.1: Working Application Prototype Screenshots]
+
+
+	Figure 5.1: Working Application Prototype Screenshots
+	5.3 Team Work Distribution & Individual Contribution Matrix
+To meet the individual grading requirements, our group split the technical tasks evenly. Table 5.1 details the exact sections built by each team member.
+Table 5.1: Individual contribution matrix
+Team Member Name
+	USN
+	Assigned Core Modules / Tasks
+	Contribution %
+	[Student 1]
+	[USN 1]
+	Requirements gathering, Frontend UI localization
+	25%
+	[Student 2]
+	[USN 2]
+	Core computational engine execution logic
+	25%
+	[Student 3]
+	[USN 3]
+	Database schema design & Data tier scripting
+	25%
+	[Student 4]
+	[USN 4]
+	Test case execution, Handoff documentation
+	25%
+	
+
+6. Testing, Field Validation & Social Impact Assessment
+This chapter details our functional testing verification steps, site deployment outcomes, and future scaling plans.
+6.1 Test Cases and Validation Matrix
+Our software prototype was evaluated against key user-input test scenarios before final field deployment,  shown in Table 6.1.
+Table 6.1: Test cases
+Test Case ID
+	Feature Evaluated
+	Input Scenario Tested
+	Expected System Behavior
+	Result (Pass / Fail)
+	TC-01
+	UI Initialization
+	Launching app on phone
+	App menu displays in local language layout
+	PASS
+	TC-02
+	Input Validation
+	Submitting empty text fields
+	System blocks submission and flags warning
+	PASS
+	TC-03
+	Core Logic Check
+	Triggering calculation functions
+	Math loops execute correctly without crashing
+	PASS
+	TC-04
+	Local Storage
+	Saving data entry records
+	Content writes cleanly to local database layer
+	PASS
+	6.2 Societal Benefit & Sustainability Blueprint
+This section details how the engineering work directly benefits our local neighborhood setting.
+Table 6.2: Baseline vs. Post-Deployment Impact Assessment
+Evaluation Parameter
+	Before (Manual Process)
+	After (Deployed App)
+	Measured Improvement
+	Time per entry / task
+	[e.g., 5–7 minutes]
+	[e.g., < 45 seconds]
+	[e.g., ~85% faster]
+	Data loss / error rate
+	[e.g., Frequent / ~25%]
+	[e.g., Validated / < 2%]
+	[e.g., 90% fewer errors]
+	Local language usability
+	[e.g., English-only / Paper]
+	[e.g., Kannada + Simple UI]
+	[e.g., 100% readability]
+	
+
+Sustainability and Community Handover: To ensure continued use after the semester, we packaged the application into a self-contained offline bundle and handed it over to [Stakeholder Name & Designation, e.g., Headmaster / Panchayat Officer] along with a 1-page quick-start guide. The system requires zero recurring server or license fees, enabling the local coordinator to operate and maintain records independently.
+6.3 Future Scaling, Team Learning and Social Reflection
+Based on adoption, scaling could be managed through:
+* Horizontal expansion: Standardizing application modules so adjacent communities or regional institutions can launch independent variants of this tool.
+* Vertical expansion: Centralizing local storage into cloud database frameworks to safely preserve records for multiple active user nodes.
+Through this community project, our team learned how to translate real-world stakeholder constraints - such as low digital literacy, regional language needs, and intermittent internet - into simple, reliable software. Working directly with [Target Community/Organization] strengthened our field communication, teamwork, and appreciation for Educational Social Responsibility (ESR).
+________________
+
+
+References
+1. VTU 2025 Scheme Syllabus — Community Project / Societal Project (1BCP308), Visvesvaraya Technological University, Belagavi.
+2. [Insert Existing App / Government Portal / Technical Documentation Reference 1]
+3. [Insert Existing App / Government Portal / Technical Documentation Reference 2]
+
+
+7. Annexures 
+7.1 Annexure A
+Field Notes and Signed Stakeholder Interview Transcripts.
+Date of Visit: [Insert Date of Visit]
+Location: [Insert Neighborhood / Village Name, Belagavi]
+Who we spoke to: [Local facility supervisors, school staff, or general citizens]
+7.1.1 Objective of the Field Interaction
+The main goal of our field visit was to see how things are currently being done on-site, map out where the manual paperwork fails, and learn directly from the community what features our app needs to have.
+7.1.2 Structured Interview Log and Questions
+1. Question 01: What is the main problem you have with the way things are done right now? User Response: [Insert stakeholder response]
+2. Question 02: What do you want our new digital app to look like? User Response: [Insert stakeholder response]
+
+
+Sample Survey Form Used
+1. How often do mistakes happen with the current system?
+   [ ] Many times a day       [ ] Every few days       [ ] Rarely
+
+
+2. How hard is it to manage this work manually on paper?
+   [ ] Very Hard              [ ] Medium               [ ] Easy
+
+
+3. Does our new app load properly on your phone?
+   [ ] Yes, works great       [ ] Works but runs slow   [ ] Will not open
+
+
+4. Does having the app in your local language help you use it?
+   [ ] Yes, it is necessary    [ ] Helps a little bit   [ ] Not needed
+	
+
+
+
+Stakeholder
+	1. Stakeholder 1
+	Name:
+	_______________
+	Signature:
+	____________
+	2. Stakeholder 2
+	Name:
+	_______________
+	Signature:
+	____________
+	
+
+7.2 Annexure B
+High-Resolution Geo-Tagged Photographs of Team and Stakeholders during Field Validation.
+1. Figure 7.1, showing team members speaking with the local site manager to write down the problem details. Geo-Coordinates: [Insert Latitude° N, Longitude° E]
+
+
+[Insert image, in place of e.g. placeholder image]
+
+
+	Figure 7.1 Team members speaking with the local site manager
+	
+
+2. Figure 7.2, showing our working app prototype screens to a small group of local users to see if they can read the local language buttons easily. Geo-Coordinates: [Insert Latitude° N, Longitude° E]
+
+
+
+
+[Insert image, in place of e.g. placeholder image]
+
+
+	Figure 7.2 Showing our working app prototype screens
+	
+
+
+
+
+
+________________
+
+
+ 
+Department of Computer Science and Engineering
+	2026–2027

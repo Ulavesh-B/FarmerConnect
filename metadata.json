@@ -1,0 +1,8 @@
+{
+  "name": "Remix FarmerConnect — Local Farmer Market Information System",
+  "description": "Connect • Trade • Prosper. A multilingual local agricultural marketplace connecting farmers directly with buyers and consumers across 27 districts, featuring role-based dashboards, registered farmer directory, crop listings, market price records, and Chart.js analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
